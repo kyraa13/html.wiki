@@ -48,3 +48,91 @@
 * `<u>` => Defines some text that is unarticulated and styled differently from normal text
 * `<var>` => Defines a variable
 * `<wbr>` => Defines a possible line-break
+
+## Forms And Input
+* `<form>` => Defines an HTML form for user input
+* `<input>` => Defines an input control
+* `<textarea>` => Defines a multiline input control (text area)
+* `<button>` => Defines a clickable button
+* `<select>` => Defines a drop-down list
+* `<optgroup>` => Defines a group of related options in a drop-down list
+* `<option>` => Defines an option in a drop-down list
+* `<label>` => Defines a label for an <input> element
+* `<fieldset>` => Groups related elements in a form
+* `<legend>` => Defines a caption for a <fieldset> element
+* `<datalist>` => Specifies a list of pre-defined options for input controls
+* `<output>` => Defines the result of a calculation
+
+## Frames
+* `<iframe>` => Defines an inline frame
+
+## Images
+* `<img>` => Defines an image
+* `<map>` => Defines a client-side image map
+* `<area>` => Defines an area inside an image map
+* `<canvas>` => Used to draw graphics, on the fly, via scripting (usually JavaScript
+* `<figcaption>` => Defines a caption for a <figure> element
+* `<figure>` => Specifies self-contained content
+* `<picture>` => Defines a container for multiple image resources
+* `<svg>` => Defines a container for SVG graphics
+
+## Audio / Video
+* `<audio>` => Defines sound content
+* `<source>` => Defines multiple media resources for media elements (<video>, <audio> and <picture>)
+* `<track>` => Defines text tracks for media elements (<video> and <audio>)
+* `<video>` => Defines a video or movie
+
+## Link
+* `<a>` => Defines a hyperlink
+* `<link>` => Defines the relationship between a document and an external resource (most used to link to style sheets)
+* `<nav>` => Defines navigation links
+
+## List
+* `<menu>` => Defines an alternative unordered list
+* `<ul>` => Defines an unordered list
+* `<ol>` => Defines an ordered list
+* `<li>` => Defines a list item
+* `<dl>` => Defines a description list
+* `<dt>` => Defines a term/name in a description list
+* `<dd>` => Defines a description of a term/name in a description list
+
+## Tables
+* `<table>` => Defines a table
+* `<caption>` => Defines a table caption
+* `<th>` => Defines a header cell in a table
+* `<tr>` => Defines a row in a table
+* `<td>` => Defines a cell in a table
+* `<thead>` => Groups the header content in a table
+* `<tbody>` => Groups the body content in a table
+* `<tfoot>` => Groups the footer content in a table
+* `<col>` => Specifies column properties for each column within a <colgroup> element
+* `<colgroup>` => Specifies a group of one or more columns in a table for formatting
+
+## Styles and semantics
+* `<style>` => Defines style information for a document
+* `<div>` => Defines a section in a document
+* `<span>` => Defines a section in a document
+* `<header>` => Defines a header for a document or section
+* `<hgroup>` => Defines a header and related content
+* `<footer>` => Defines a footer for a document or section
+* `<main>` => Specifies the main content of a document
+* `<section>` => Defines a section in a document
+* `<search>` => Defines a search section
+* `<article>` => Defines an article
+* `<aside>` => Defines content aside from the page content
+* `<details>` => Defines additional details that the user can view or hide
+* `<dialog>` => Defines a dialog box or window
+* `<summary>` => Defines a visible heading for a `<details>` element
+* `<data>` => Adds a machine-readable translation of a given content
+
+## Meta info
+* `<head>` => Defines information about the document
+* `<meta>` => Defines metadata about an HTML document
+* `<base>` => pecifies the base URL/target for all relative URLs in a document
+
+## Programming
+* `<script>` => Defines a client-side script
+* `<noscript>` => Defines an alternate content for users that do not support client-side scripts
+* `<embed>` => Defines a container for an external resource
+* `<object>` => Defines a container for an external resource
+* `<param>` => Defines a parameter for an object
